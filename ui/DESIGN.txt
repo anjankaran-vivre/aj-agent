@@ -1,0 +1,56 @@
+# UI Design for AJ Desktop App
+# Theme: Cyber/Terminal/Hacker aesthetic
+
+COLORS = {
+    'bg_dark': '#0a0a0f',
+    'bg_panel': '#1a1a2e',
+    'bg_input': '#0a0a15',
+    'cyan': '#00ffff',
+    'green': '#00ff88',
+    'pink': '#ff00ff',
+    'red': '#ff4444',
+    'gray': '#667788',
+    'gray_dark': '#445566'
+}
+
+FONTS = {
+    'title': ('Consolas', 16, 'bold'),
+    'heading': ('Consolas', 10, 'bold'),
+    'body': ('Consolas', 10),
+    'small': ('Consolas', 8),
+    'mono': ('Consolas', 9)
+}
+
+LAYOUT = """
+┌─────────────────────────────────────────────────────────┐
+│  ◈ AJ                              ● WAKE ON           │
+├─────────────────────────────────────────────────────────┤
+│                                                         │
+│              ┌─────────────────────────┐                 │
+│              │                         │                 │
+│              │      ╔═══════╗          │                 │
+│              │      ║  ◈ AJ ║          │                 │
+│              │      ╚═══════╝          │                 │
+│              │                         │                 │
+│              │   [LISTENING...]        │                 │
+│              └─────────────────────────┘                 │
+│                                                         │
+├─────────────────────────────────────────────────────────┤
+│  SYSTEM STATUS      │  ACTIVE AGENTS    │  ACTIVITY LOG    │
+│  ─────────────     │  ───────────    │  ────────────   │
+│  CPU: 25%         │  ● system      │  [12:30] WAKE   │
+│  RAM: 45%         │  ● browser     │  [12:30] LISTEN │
+│  TIME: 12:30      │  ● media       │  [12:31] THINK │
+│                   │  ● memory      │                 │
+├─────────────────────────────────────────────────────────┤
+│  🎤 WAKE UP  │  🔊 TEST  │  ⏰  │  💻  │  ╳ EXIT   │
+└─────────────────────────────────────────────────────────┘
+"""
+
+ANIMATIONS = {
+    'idle': 'Cyan pulse animation',
+    'listening': 'Green scanning line + particles',
+    'processing': 'Pink spinning indicators',
+    'speaking': 'Red glow pulse',
+    'sleep': 'Dim cyan, "zzz..." text'
+}
